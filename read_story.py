@@ -37,7 +37,7 @@ def get_data_dir():
             "CODE_ROOT_DIR env var not set. "
             "Example: export CODE_ROOT_DIR=/home/jonas"
         )
-    return os.path.join(code_root, "Code", "ml", "llama2.c", "data", "TinyStories_all_data")
+    return os.path.join(code_root, "code", "ml", "llama2.c", "data", "TinyStories_all_data")
 
 
 def get_shard_paths():
